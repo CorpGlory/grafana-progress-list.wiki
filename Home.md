@@ -5,7 +5,9 @@ It first case you can use only `total` aggregate function. See two examples belo
 
 ## Max value example: Phones Battery charge
 
-suppose you have dataset:
+### Dataset
+
+Suppose you have dataset if format:
 
 | date  | name | charge |
 | ------------- | ------------- | ------------- |
@@ -25,11 +27,33 @@ The data is auto-generated.
 If you visualise this data with standard Grafana Graph panel, you would get something like this
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_graph.png">
 
+### Query
+
 Now you can create a new Progress List Panel with query like this
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_query.png">
 
 Pay attention to fields section where `name` and `charge` are selected.
+
+### Options
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_options.png">
+
+Where 
+
+**Mapping**
+
+* `Stat` = `current` - to show current charge of each phone
+* `Progress Type` = `max value` and `Max Value` = `100` - each value is percentage to maximum value: `100`
+
+**Value Labels**
+* `Type` = `percentage` - we are showing how many percent the value is from `Max Value`. 
+* `Postfix` = ` %` - percentage sign in the end
+
+**Coloring**
+* `Type` = `thresholds` - to show red when charge is low , etc..
+* `Thresholds` and `colours` is the standard way to make colour thresholds. 
+
 
 ## TODO:
 - shared value case (Votes & Rating)
