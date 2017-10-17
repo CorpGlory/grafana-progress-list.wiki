@@ -25,8 +25,17 @@ suppose you have dataset:
 | 2017-06-10T13:49:42.192Z | Honor 9 | 77.3848857242402 |
 | 2017-06-10T13:49:43.704Z | Samsung Galaxy S8 | 20.05863769968002 |
 
-Here you can make pairs `(deviceName, batteryCharge)` and show current battery charge, selecting max value equals to 100.
+Here you can make pairs `(name, charge)` and show current battery charge, selecting max value equals to 100.
 
+If you visualise this data with standard Grafana Graph panel, you would get something like this
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_graph.png">
+
+Now you can create a new Progress List Panel with query like this
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_query.png">
+
+The data is auto-generated. 
+ 
 
 ## TODO:
 - nice table for dataset and link to real csv
