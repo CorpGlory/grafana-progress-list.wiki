@@ -13,8 +13,8 @@ Then you need to choose to progress type: "max value or shared value".
 
 suppose you have dataset:
 
-| date  | phoneName | charge |
-| ------------- | ------------- |
+| date  | name | charge |
+| ------------- | ------------- | ------------- |
 | 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 | 
 | 2017-06-10T13:49:31.766Z | iPhone 7 | 67.97330090041439 |
 | 2017-06-10T13:49:33.344Z | Honor 9 | 77.34158163607665 |
