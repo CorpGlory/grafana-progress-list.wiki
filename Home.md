@@ -3,12 +3,6 @@
 It's possible to use plugin in two mode: when you have only key section and when you have pair `(key, value)`.
 It first case you can use only `total` aggregate function. See two examples below.
 
-
-you need pair of values: `(key, value)` where you aggregate by `key` field my `value` by `stat` function, where `stat= current|min|max|total`.
-
-Then you need to choose to progress type: "max value or shared value". 
-
-
 ## Max value example: Phones Battery charge
 
 suppose you have dataset:
@@ -38,6 +32,4 @@ Now you can create a new Progress List Panel with query like this
 Pay attention to fields section where `name` and `charge` are selected.
 
 ## TODO:
-- nice table for dataset and link to real csv
-- add screendshots: query editor, options and render results
 - shared value case (Votes & Rating)
