@@ -14,6 +14,14 @@ In this case we want to make a rating of violation types.
 | 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 |
 | 2017-06-10T13:49:31.766Z | iPhone 7 | 67.97330090041439 |
 
+### Query 
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_query.png">
+
+### Options
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_options.png">
+
 ## Phones Battery charge example
 
 ### Dataset
