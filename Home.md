@@ -3,7 +3,18 @@
 It's possible to use plugin in two mode: when you have only key section and when you have pair `(key, value)`.
 It first case you can use only `total` aggregate function. See two examples below.
 
-## Max value example: Phones Battery charge
+## Violations Rating
+
+In this case we want to make a rating of violation types.
+
+### Dataset
+
+| date  | type |
+| ------------- | ------------- |
+| 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 |
+| 2017-06-10T13:49:31.766Z | iPhone 7 | 67.97330090041439 |
+
+## Phones Battery charge example
 
 ### Dataset
 
@@ -11,7 +22,7 @@ Suppose you have dataset if format:
 
 | date  | name | charge |
 | ------------- | ------------- | ------------- |
-| 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 | 
+| 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 |
 | 2017-06-10T13:49:31.766Z | iPhone 7 | 67.97330090041439 |
 | 2017-06-10T13:49:33.344Z | Honor 9 | 77.34158163607665 |
 | 2017-06-10T13:49:35.023Z | OnePlus 5 | 12.135238055164521 |
@@ -53,7 +64,3 @@ Where
 **Coloring**
 * `Type` = `thresholds` - to show red when charge is low , etc..
 * `Thresholds` and `colours` is the standard way to make colour thresholds. 
-
-
-## TODO:
-- shared value case (Votes & Rating)
