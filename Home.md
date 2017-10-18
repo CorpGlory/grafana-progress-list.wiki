@@ -19,13 +19,32 @@ Let's make a subset based on https://catalog.data.gov/dataset/traffic-violations
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_query.png">
 
-There is only one field to select. 
+There is only one field to select: `violationType`.
 
 ### Options
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_options.png">
 
-In this case we have data in format `(time, violationType)` . There is no associated value to the timestamp. Only `total` aggregation function is available for such case.
+In this case we have data in format `(time, violationType)` . There is no associated value to the timestamp. 
+
+**Mapping**
+
+* `Stat` = `current` - only `total` aggregation function is available for such case (keys without values)
+* `Progress type` = `shared` means that progress of each item would be equal to `myTotal / allTotal`
+
+**Sorting**
+
+* `Type` = `decreasing` because biggest value to the top
+
+**Value Labels**
+
+* `Type` = `absolute` to show absolute value on the right of progress item
+
+**Coloring**
+
+* `Type` = `key mapping` to determine how each key should look like
+
+
 
 ### Result
 
