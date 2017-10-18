@@ -5,22 +5,31 @@ It first case you can use only `total` aggregate function. See two examples belo
 
 ## Violations Rating
 
-In this case we want to make a rating of violation types.
-
 ### Dataset
 
-| date  | type |
+Let's make a subset based on https://catalog.data.gov/dataset/traffic-violations-56dda. Here we are interested in timestamp and violation type: 
+
+| date  | violationType |
 | ------------- | ------------- |
-| 2017-06-10T13:49:30.570Z | HTC U11 | 48.77417982668406 |
-| 2017-06-10T13:49:31.766Z | iPhone 7 | 67.97330090041439 |
+| 2017-06-10T13:49:30.570Z | Warning |
+| 2017-06-10T13:49:31.766Z | Citation |
+| ... | ... |
 
 ### Query 
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_query.png">
 
+There is only one field to select. 
+
 ### Options
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_options.png">
+
+In this case we have data in format `(time, violationType)` . There is no associated value to the timestamp. Only `total` aggregation function is available for such case.
+
+### Result
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_violations_result.png">
 
 ## Phones Battery charge example
 
@@ -39,6 +48,7 @@ Suppose you have dataset if format:
 | 2017-06-10T13:49:40.517Z | iPhone 7 | 67.91366914595524 |
 | 2017-06-10T13:49:42.192Z | Honor 9 | 77.3848857242402 |
 | 2017-06-10T13:49:43.704Z | Samsung Galaxy S8 | 20.05863769968002 |
+| ... | ... | ... |
 
 Here you can make pairs `(name, charge)` and show current battery charge, selecting max value equals to 100.
 The data is auto-generated. 
