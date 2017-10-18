@@ -101,3 +101,8 @@ Where
 **Coloring**
 * `Type` = `thresholds` - to show red when charge is low , etc..
 * `Thresholds` and `colours` is the standard way to make colour thresholds. 
+
+### Result 
+
+<img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_result.png">
+
