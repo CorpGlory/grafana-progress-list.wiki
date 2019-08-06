@@ -1,3 +1,7 @@
+# Installation
+
+Installation described [here](https://github.com/CorpGlory/grafana-progress-list/wiki/Installation)
+
 # Tutorials
 
 It's possible to use plugin in two mode: when you have only key section and when you have pair `(key, value)`.
