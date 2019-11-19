@@ -106,6 +106,14 @@ Where
 * `Type` = `thresholds` - to show red when charge is low , etc..
 * `Thresholds` and `colours` is the standard way to make colour thresholds. 
 
+**Tooltip**
+
+* all series - tooltip will show current values of all series and highlight series than under cursor
+![image](https://user-images.githubusercontent.com/5675912/69138739-42e4fd00-0ad0-11ea-9cf2-a39f64624c8f.png)
+* single - tooltip will show only value of serie under cursor
+![image](https://user-images.githubusercontent.com/5675912/69138783-5b551780-0ad0-11ea-8c12-abce9e5ef933.png)
+
+
 ### Result 
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_result.png">
