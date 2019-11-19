@@ -108,9 +108,9 @@ Where
 
 **Tooltip**
 
-* all series - tooltip will show current values of all series and highlight series than under cursor
+* all series - tooltip will show current values of all series and highlight a serie that is under cursor
 ![image](https://user-images.githubusercontent.com/5675912/69138739-42e4fd00-0ad0-11ea-9cf2-a39f64624c8f.png)
-* single - tooltip will show only value of serie under cursor
+* single - tooltip will show only value of a serie that is under cursor
 ![image](https://user-images.githubusercontent.com/5675912/69138783-5b551780-0ad0-11ea-8c12-abce9e5ef933.png)
 
 
