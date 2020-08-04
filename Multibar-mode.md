@@ -13,3 +13,6 @@ To render data in multibar mode you need:
 **Caveats:**
 - Colors for progressbar parts are not configurable yet: there are only green, yellow and red.
 - Not possible to skip multiple columns, yet.
+
+Example:
+![image](https://user-images.githubusercontent.com/47055832/89299829-f0546c80-d66f-11ea-8f81-a47044d31920.png)
