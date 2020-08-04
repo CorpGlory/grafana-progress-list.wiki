@@ -1,7 +1,7 @@
 To render data in multibar mode you need:
  1. Add a query **in Table format**, e.g.:
 
-![image](https://user-images.githubusercontent.com/47055832/89303975-90f95b00-d675-11ea-9e9f-09a33d4c0023.png)
+![image](https://user-images.githubusercontent.com/66464000/89312307-2dc4f400-d688-11ea-8ca3-3f83a79b32c7.png)
 
  2. Go to **Visualization tab** and enable **Multibar mode**:
 
