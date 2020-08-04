@@ -11,6 +11,6 @@ To render data in multibar mode:
 
 - select column which should be skipped (if it's necessary), e.g. if query returns Time column which you don't need
 
-Note:
+Caveats:
 - colors for the progressbar parts are not configurable yet, there are only green, yellow and red
 - it's not possible to skip multiple columns yet
