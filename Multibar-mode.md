@@ -8,7 +8,7 @@ To render data in multibar mode you need:
 ![image](https://user-images.githubusercontent.com/47055832/89299878-02cea600-d670-11ea-9a46-0d503488d1f7.png)
 
  - select **Key column** (Column with the title for each progressbar)
- - select **Skip column** (Column which should be skipped (if it's necessary), e.g. if query returns the **Time column** which you don't need)
+ - select **Skip column** (Column which should be skipped (if it's necessary), e.g. if query returns the **Time** column which you don't need)
 
 **Caveats:**
 - Colors for progressbar parts are not configurable yet: there are only green, yellow and red.
