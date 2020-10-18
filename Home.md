@@ -5,7 +5,7 @@ Installation described [here](https://github.com/CorpGlory/grafana-progress-list
 # Tutorials
 
 It's possible to use plugin in two mode: when you have only key section and when you have pair `(key, value)`.
-It first case you can use only `total` aggregate function. See two examples below.
+It first case you can use only `total` aggregate function. See two examples below. To debug responses from datasources, it's useful to use default https://grafana.com/docs/grafana/latest/panels/visualizations/table/ , which looks like this project somehow :)
 
 ## Violations Rating
 
