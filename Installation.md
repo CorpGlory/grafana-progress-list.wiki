@@ -3,8 +3,8 @@
 #### Local grafana
 ```bash
 cd /var/lib/grafana/plugins
-wget https://github.com/CorpGlory/grafana-progress-list/archive/v1.0.7.zip
-unzip v1.0.7.zip
+wget https://github.com/CorpGlory/grafana-progress-list/archive/v1.0.8.zip
+unzip v1.0.8.zip
 sudo service grafana restart
 ```
 
@@ -14,7 +14,7 @@ docker run \
   -d \
   -p 3000:3000 \
   --name=grafana \
-  -e "GF_INSTALL_PLUGINS=https://github.com/CorpGlory/grafana-progress-list/archive/v1.0.7.zip;corpglory-progresslist-panel" \
+  -e "GF_INSTALL_PLUGINS=https://github.com/CorpGlory/grafana-progress-list/archive/v1.0.8.zip;corpglory-progresslist-panel" \
   grafana/grafana
 ```
 
