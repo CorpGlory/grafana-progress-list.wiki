@@ -121,3 +121,49 @@ Where
 
 <img src="https://github.com/CorpGlory/grafana-progress-list/blob/master/docs/tut_bat_result.png">
 
+## Roles count example
+
+### Dataset
+
+Suppose you have dataset in table format:
+
+![image](https://user-images.githubusercontent.com/39257464/112060005-ad4af900-8b6d-11eb-97e1-b80322b24ab0.png)
+
+### Query
+
+Now you can create a new Progress List Panel with query like this
+
+![image](https://user-images.githubusercontent.com/39257464/112060336-1af72500-8b6e-11eb-84cb-17d26fe3da6d.png)
+
+### Options
+
+You will get something like this with default options
+
+![image](https://user-images.githubusercontent.com/39257464/112061999-5bf03900-8b70-11eb-9ef9-199d3efebced.png)
+
+Now you can customize your Progress List panel using options
+
+**Columns**
+
+![image](https://user-images.githubusercontent.com/39257464/112063045-da010f80-8b71-11eb-8a1a-77efd4f0c25c.png)
+
+* `Key column` - select the key column for mapping values
+* `Skip columns` - to remove columns from mapping
+
+![image](https://user-images.githubusercontent.com/39257464/112063166-087eea80-8b72-11eb-9292-06f0c81f049b.png)
+
+**Tooltip**
+
+* all series - tooltip will show current values of all series and highlight a serie that is under cursor
+![image](https://user-images.githubusercontent.com/39257464/112063301-3c5a1000-8b72-11eb-93b4-949f6e440f8b.png)
+* single - tooltip will show only value of a serie that is under cursor
+![image](https://user-images.githubusercontent.com/39257464/112063348-54ca2a80-8b72-11eb-81b7-aa0c224de95c.png)
+
+**Appearance**
+
+![image](https://user-images.githubusercontent.com/39257464/112063803-05d0c500-8b73-11eb-8dbc-05841306a6f4.png)
+
+* `Sorting` - sort progress bars in ascending or descending order
+* `Limit` - limit the number of displayed progress bars to prevent panel freezing (50 by default)
+
+![image](https://user-images.githubusercontent.com/39257464/112064161-98716400-8b73-11eb-98cc-f2f9681d8478.png)
