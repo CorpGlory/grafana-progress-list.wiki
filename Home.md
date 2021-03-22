@@ -167,3 +167,13 @@ Now you can customize your Progress List panel using options
 * `Limit` - limit the number of displayed progress bars to prevent panel freezing (50 by default)
 
 ![image](https://user-images.githubusercontent.com/39257464/112064161-98716400-8b73-11eb-98cc-f2f9681d8478.png)
+
+**Key Labels**
+
+![image](https://user-images.githubusercontent.com/39257464/112065421-a7591600-8b75-11eb-8ef5-679f30b2e73f.png)
+
+* `Title Type` - `Separate title line` or `inline` formats to display bar and labels (`Separate` by default)
+* `Size` - Label font-size in pixels (14px by default)
+* `Alias` - a way to rewrite label. Use `$__key` variable to access the original title. You can use HTML here.
+
+![image](https://user-images.githubusercontent.com/39257464/112065488-c22b8a80-8b75-11eb-97b0-36154651a815.png)
