@@ -2,19 +2,18 @@
 
 Installing instruction is [here](https://github.com/CorpGlory/grafana-progress-list/wiki/Installation)
 
-# Tutorials
+## Demo
 
-Plugin supporting two modes: 
-1. when you have only 'key' section 
-2. when you have pair `(key, value)`.
-In the first case, you can use only `total` aggregate function. 
-To debug responses from datasources, you could use https://grafana.com/docs/grafana/latest/panels/visualizations/table/ , which looks like this project somehow :)
+https://grafana.corpglory.com/d/2v8-HypGk/progress-list-01-basic?orgId=4
+
 
 ### Dataset
 
 Suppose you have dataset in table format:
 
 ![image](https://user-images.githubusercontent.com/39257464/112060005-ad4af900-8b6d-11eb-97e1-b80322b24ab0.png)
+
+To debug responses from datasources, you could use https://grafana.com/docs/grafana/latest/panels/visualizations/table/ , which looks like this project somehow :)
 
 ### Query
 
