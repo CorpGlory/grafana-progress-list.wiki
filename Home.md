@@ -154,6 +154,8 @@ Now you can customize your Progress List panel using options
 
 **Tooltip**
 
+![image](https://user-images.githubusercontent.com/39257464/114361276-9e5cd280-9b7e-11eb-8665-24591568c37a.png)
+
 * all series - tooltip will show current values of all series and highlight a serie that is under cursor
 ![image](https://user-images.githubusercontent.com/39257464/112063301-3c5a1000-8b72-11eb-93b4-949f6e440f8b.png)
 * single - tooltip will show only value of a serie that is under cursor
@@ -168,7 +170,23 @@ Now you can customize your Progress List panel using options
 
 ![image](https://user-images.githubusercontent.com/39257464/112064161-98716400-8b73-11eb-98cc-f2f9681d8478.png)
 
+**Value Labels**
+
+![image](https://user-images.githubusercontent.com/39257464/114361709-1f1bce80-9b7f-11eb-8ecf-89c535358fd3.png)
+
+* `Type` - `absolute` or `percentage` values formats. We are showing how many percent the value is from maximum in `percetange` type.
+* `Prefix` - symbols before value label
+* `Postfix` - symbols after value label (` %` - sign is default for `percetange` value type)
+* `Size` - Value label font-size in pixels (14px by default)
+* `Decimals` - to set decimal precision
+* `Null Value` - override `null` values in data
+
+![image](https://user-images.githubusercontent.com/39257464/114361842-51c5c700-9b7f-11eb-8267-6f62d798d927.png)
+
 **Key Labels**
+
+* `Title Type` - `Separate title line` or `inline` formats to display bar and labels (`Separate` by default)
+* `Size` - Label font-size in pixels (14px by default)
 
 ![image](https://user-images.githubusercontent.com/39257464/112065421-a7591600-8b75-11eb-8ef5-679f30b2e73f.png)
 
@@ -177,3 +195,19 @@ Now you can customize your Progress List panel using options
 * `Alias` - a way to rewrite label. Use `$__key` variable to access the original title. You can use HTML here.
 
 ![image](https://user-images.githubusercontent.com/39257464/112065488-c22b8a80-8b75-11eb-97b0-36154651a815.png)
+
+**Coloring**
+
+![image](https://user-images.githubusercontent.com/39257464/114367091-c2bbad80-9b84-11eb-82cb-da6942ca213a.png)
+
+* `Opacity` - set bars opacity (0.5 by default)
+* `Type` = `pallete` to set bars colors by build-in Grafana pallete
+* `Type` = `thresholds` to define two threshold values. <25 = Red, 25:60 = Orange, >60 = Green
+
+![image](https://user-images.githubusercontent.com/39257464/114370302-ff3cd880-9b87-11eb-9e7a-b749180d13f2.png)
+![image](https://user-images.githubusercontent.com/39257464/114371008-c0f3e900-9b88-11eb-8206-2aa05d1bfef3.png)
+
+* `Type` = `key mapping` to determine how each key should look like
+
+![image](https://user-images.githubusercontent.com/39257464/114370664-65c1f680-9b88-11eb-82af-28577106feae.png)
+![image](https://user-images.githubusercontent.com/39257464/114370788-8722e280-9b88-11eb-9469-48e9811008a7.png)
