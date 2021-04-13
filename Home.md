@@ -31,7 +31,7 @@ Default options example:
 ### 4. Customisation
 You could customise Progress List by using options:
 
-**Columns**
+### **Columns**
 * `Key column` - selecting the key column for mapping values.
 * `Skip columns` - removing columns from mapping.
 
@@ -40,7 +40,7 @@ You could customise Progress List by using options:
 Example: 
 
 ![image](https://user-images.githubusercontent.com/39257464/112063166-087eea80-8b72-11eb-9292-06f0c81f049b.png)
-**Tooltips**
+### **Tooltips**
 * all series - tooltip will show current values of all series and highlight a serie that is under cursor
 * single - tooltip will show only value of a series under cursor.
 
