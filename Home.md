@@ -6,6 +6,8 @@ For more information, visit the docs on [plugin installation ](https://github.co
 
 See the [Demo](https://grafana.corpglory.com/d/2v8-HypGk/progress-list-01-basic?orgId=4) 
 
+## Getting Started
+
 ### 1. Dataset
 
 Suppose you have dataset in table format:
@@ -26,9 +28,10 @@ Default options example:
 
 ![image](https://user-images.githubusercontent.com/39257464/112061999-5bf03900-8b70-11eb-9ef9-199d3efebced.png)
 
-### 4. Customising _Progress List_ by using options:
+### 4. Customisation
+You could customise Progress List by using options:
 
-### - **4.1 Columns:**
+**Columns**
 * `Key column` - selecting the key column for mapping values.
 * `Skip columns` - removing columns from mapping.
 
@@ -37,14 +40,9 @@ Default options example:
 Example: 
 
 ![image](https://user-images.githubusercontent.com/39257464/112063166-087eea80-8b72-11eb-9292-06f0c81f049b.png)
-
-### - **4.2 Tooltips**
+**Tooltips**
 * all series - tooltip will show current values of all series and highlight a serie that is under cursor
 * single - tooltip will show only value of a series under cursor.
-
-![image](https://user-images.githubusercontent.com/39257464/114361276-9e5cd280-9b7e-11eb-8665-24591568c37a.png)
-
- 
 
 ![image](https://user-images.githubusercontent.com/39257464/112063301-3c5a1000-8b72-11eb-93b4-949f6e440f8b.png)
 
@@ -53,8 +51,6 @@ Example:
 ### **5. Appearance** 
 * `Sorting` - sort progress bars in ascending or descending order
 * `Limit` - limit the number of displayed progress bars to prevent panel freezing (50 by default)
-
-![image](https://user-images.githubusercontent.com/39257464/112063803-05d0c500-8b73-11eb-8dbc-05841306a6f4.png)
 
 ![image](https://user-images.githubusercontent.com/39257464/112064161-98716400-8b73-11eb-98cc-f2f9681d8478.png)
 
@@ -70,7 +66,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/114361842-51c5c700-9b7f-11eb-8267-6f62d798d927.png)
 
-### **5.1 Key Labels:** 
+### **6 Key Labels:** 
 
 * `Title Type` - `Separate title line` or `inline` formats to display bar and labels (`Separate` by default)
 * `Size` - Label font-size in pixels (14px by default)
@@ -80,7 +76,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/112065488-c22b8a80-8b75-11eb-97b0-36154651a815.png)
 
-### **6. Coloring:** 
+### **7. Coloring:** 
 * `Opacity` - set bars opacity (0.5 by default)
 * `Type` = `pallet` to set bars color by build-in Grafana pallet
 * `Type` = `thresholds` to define two threshold values. <25 = Red, 25:60 = Orange, >60 = Green
