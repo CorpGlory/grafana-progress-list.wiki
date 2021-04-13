@@ -66,7 +66,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/114361842-51c5c700-9b7f-11eb-8267-6f62d798d927.png)
 
-### **6 Key Labels:** 
+### **6. Key Labels:** 
 
 * `Title Type` - `Separate title line` or `inline` formats to display bar and labels (`Separate` by default)
 * `Size` - Label font-size in pixels (14px by default)
