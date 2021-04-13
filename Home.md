@@ -48,13 +48,13 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/112063348-54ca2a80-8b72-11eb-81b7-aa0c224de95c.png)
 
-### **5. Appearance** 
+### **Appearance** 
 * `Sorting` - sort progress bars in ascending or descending order
 * `Limit` - limit the number of displayed progress bars to prevent panel freezing (50 by default)
 
 ![image](https://user-images.githubusercontent.com/39257464/112064161-98716400-8b73-11eb-98cc-f2f9681d8478.png)
 
-### **5. Value Labels:** 
+### **Value Labels:** 
 * `Type` - `absolute` or `percentage` values formats. Shows how many percent the value is from maximum in `percentage` type.
 * `Prefix` - symbols before value label
 * `Postfix` - symbols after value label (` %` - sign is default for `percentage` value type)
@@ -66,7 +66,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/114361842-51c5c700-9b7f-11eb-8267-6f62d798d927.png)
 
-### **6. Key Labels:** 
+### **Key Labels:** 
 
 * `Title Type` - `Separate title line` or `inline` formats to display bar and labels (`Separate` by default)
 * `Size` - Label font-size in pixels (14px by default)
@@ -76,7 +76,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/39257464/112065488-c22b8a80-8b75-11eb-97b0-36154651a815.png)
 
-### **7. Coloring:** 
+### **Coloring:** 
 * `Opacity` - set bars opacity (0.5 by default)
 * `Type` = `pallet` to set bars color by build-in Grafana pallet
 * `Type` = `thresholds` to define two threshold values. <25 = Red, 25:60 = Orange, >60 = Green
