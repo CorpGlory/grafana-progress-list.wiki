@@ -14,7 +14,7 @@ Suppose you have dataset in table format:
 
 ![image](https://user-images.githubusercontent.com/39257464/112060005-ad4af900-8b6d-11eb-97e1-b80322b24ab0.png)
 
-To debug responses from datasources, you could use [Grafana Table](https://grafana.com/docs/grafana/latest/panels/visualizations/table/)
+To debug responses from datasources, you can use [Grafana Table](https://grafana.com/docs/grafana/latest/panels/visualizations/table/)
 
 ### 2. Query
 
@@ -28,12 +28,12 @@ Default options example:
 
 ![image](https://user-images.githubusercontent.com/39257464/112061999-5bf03900-8b70-11eb-9ef9-199d3efebced.png)
 
-### 4. Customisation
-You could customise Progress List by using options:
+### 4. Customization
+You could customize Progress List by using options:
 
 ### **Columns**
-* `Key column` - selecting the key column for mapping values.
-* `Skip columns` - removing columns from mapping.
+* `Key column` - selecting the key column. Values from the selected column will be used to provide titles for progress-bars.
+* `Skip columns` - removing columns from progress-bars.
 
 ![image](https://user-images.githubusercontent.com/39257464/112063045-da010f80-8b71-11eb-8a1a-77efd4f0c25c.png)
 
@@ -57,7 +57,7 @@ Example:
 ### **Value Labels:** 
 * `Type` - `absolute` or `percentage` values formats. Shows how many percent the value is from maximum in `percentage` type.
 * `Prefix` - symbols before value label
-* `Postfix` - symbols after value label (` %` - sign is default for `percentage` value type)
+* `Postfix` - symbols after value label
 * `Size` - Value label font-size in pixels (14px by default)
 * `Decimals` - to set decimal precision
 * `Null Value` - override `null` values in data
